@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 
 export default function About() {
   const aboutRef = useRef<HTMLDivElement>(null);
-  const contentRef = useRef<HTMLDivElement>(null);
+  // const contentRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
